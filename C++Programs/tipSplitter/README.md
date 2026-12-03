@@ -1,4 +1,4 @@
-#First practice program
+# First practice program
 This beyond simple program will do the calculation for you on a night out for dinner.
 
 For this program you will simply need the bill amount, total tip you'd wish to give (in percentage), and\
