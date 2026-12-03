@@ -12,15 +12,18 @@ double tipCalc(double B, double T, double P){
     return tipPerPerson;
 }
 
+
 int main(){
-    cout << "Enter the bill amount";
+    cout << "Enter the bill amount $";
         double amount = 0;
     cin >> amount;
-    cout << "Enter the percentage amount you'd like to tip";
+    cout << "Enter the percentage amount you'd like to tip ";
         double tip = 0;
     cin >> tip;
     cout << "Enter the amount of people who will be paying this bill";
         double people = 0;
     cin >> people;
 
+    cout << "For a " << amount << " dollar tab, with a tip of " << tip << "percent, Split between " << people << " people" << endl;
+    cout << " The total will be " << tipCalc(amount,tip,people);
 }
